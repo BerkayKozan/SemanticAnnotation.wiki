@@ -1,1 +1,0 @@
-Email: berkaykozan95@gmail.com

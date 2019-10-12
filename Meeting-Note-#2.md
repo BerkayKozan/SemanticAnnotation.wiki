@@ -26,7 +26,8 @@ Attendants: Dr. Suzan Üsküdarlı, Berkay Kozan
     * We can add ElasticSearch to system for time efficiency.
     * We can improve query processing system.
     * We can change how numbers are written, i.e 1000 should be written as 1,000.
-* We selected tuesdays as the meeting day and the time is 11 am.
+* Selected tuesdays as the meeting day and the time is 11 am.
+* Decided on that requirements and plans will be created after we select what I am going to do.
 
 
 ## To-Dos
